@@ -1,0 +1,14 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: auth-service
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+security:
+  jwt:
+    secret: "pJQmT5vQy3FP8p6UYMm1v4z2aF1Y9kD7rWb3sN5qX6tH8vK2wM5rC8dL1pS4uE7Z"
